@@ -1,5 +1,8 @@
 📘 Crowdfy Projekti Wiki
 👥 Tiim
+
+
+
 Kevin Siim – Full Stack arendaja
 
 Siim Nurja – Full Stack arendaja
